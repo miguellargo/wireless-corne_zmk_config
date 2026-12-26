@@ -5,7 +5,7 @@ manifest:
   projects:
     - name: zmk
       url: https://github.com/miguellargo/zmk
-      revision: 10f2a9dcab807b73ff75a0495bb3be06f4396152
+      revision: 4f846ddeb50e1d1c5c7798b591ad94b6d8324687
       import: app/west.yml
   self:
     path: config
