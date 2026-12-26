@@ -4,8 +4,8 @@ manifest:
       url-base: https://github.com/zmkfirmware
   projects:
     - name: zmk
-      remote: zmkfirmware
-      revision: main
+      url: https://github.com/miguellargo/zmk
+      revision: 92c73d9d6fcd4cdda97b3a41547ea75727d904dd
       import: app/west.yml
   self:
     path: config
